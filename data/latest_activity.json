@@ -1,12 +1,38 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-11-27T20:39:19",
-  "latest_data_date": "2026-11-27",
-  "scan_date": "2026-11-27",
+  "generated_at": "2026-12-01T00:38:43",
+  "latest_data_date": "2026-11-30",
+  "scan_date": "2026-12-01",
   "summary": {
-    "tomorrow": 0,
+    "tomorrow": 1,
     "executed_today": 0
   },
-  "tomorrow": [],
+  "tomorrow": [
+    {
+      "id": "caf5b810f8a1ad51d7",
+      "action": "ENTER",
+      "status": "PENDING",
+      "signal_date": "2026-11-30",
+      "planned_execution": "NEXT MARKET OPEN",
+      "symbol": "URBANCO",
+      "cap_bucket": "Small",
+      "strategy_key": "sma_20_50_atr05_band",
+      "strategy_label": "SMA Crossover (20/50) + 0.5x ATR Band",
+      "trigger_price": 187.86,
+      "trigger_basis": "Signal-day close",
+      "reason": "PASS | EL@Entry PASS 2026-11-30 | Score 100 | RS20 16.4% | 52W -1.0% | 20D high | Filter@Entry 2026-11-30 | 2024 4/5 (80%)",
+      "position_size_label": "3k",
+      "news_tag": "Neutral",
+      "news_catalyst": "NA",
+      "news_catalysts": "NA",
+      "news_count": 1,
+      "news_positive_count": 0,
+      "news_negative_count": 0,
+      "news_score_sum": 0,
+      "news_latest_date": "2026-11-26",
+      "news_latest_subject": "Press Release",
+      "news_fetch_status": "OK"
+    }
+  ],
   "today": []
 }

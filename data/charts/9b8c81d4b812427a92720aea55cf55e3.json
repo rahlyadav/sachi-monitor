@@ -12,11 +12,11 @@
     "stop_loss_pct": 0.0,
     "manual_stop_price": null,
     "status": "ACTIVE",
-    "latest_date": "2026-11-27",
-    "latest_close": 3450.0,
-    "return_pct": 0.7299270072992803,
-    "pnl": 25.0,
-    "bars_held": 10,
+    "latest_date": "2026-11-30",
+    "latest_close": 3500.0,
+    "return_pct": 2.1897810218978186,
+    "pnl": 75.0,
+    "bars_held": 11,
     "position_tier": "Large",
     "suggested_capital": 5000,
     "position_size_label": "5k",
@@ -52,16 +52,16 @@
     "indicator_description": "Adds prior 52-week high, SMA50, and prior 20-day close low."
   },
   "metrics": {
-    "total_return_c_pct": 27.45792681137884,
+    "total_return_c_pct": 29.30514314197854,
     "trades": 35,
     "win_rate_pct": 28.57142857142857,
-    "avg_trade_pct": 0.6591703512760549,
-    "sharpe": 0.29173132833002446,
+    "avg_trade_pct": 0.7008804659788703,
+    "sharpe": 0.30372949448682673,
     "max_drawdown_pct": -32.707126395514685
   },
   "manual_stop_price": null,
   "chart_start_date": "2026-11-12",
-  "chart_end_date": "2026-11-27",
+  "chart_end_date": "2026-11-30",
   "chart_end_reason": "latest",
   "indicator_columns": [
     "near52_high_252",
@@ -167,6 +167,15 @@
       "trade_signal": 1.0,
       "near52_high_252": 3839.9,
       "near52_sma_50": 3060.13,
+      "near52_exit_low_20": 2840.3
+    },
+    {
+      "date": "2026-11-30",
+      "Close": 3500.0,
+      "position": 1.0,
+      "trade_signal": 1.0,
+      "near52_high_252": 3839.9,
+      "near52_sma_50": 3069.54,
       "near52_exit_low_20": 2840.3
     }
   ]

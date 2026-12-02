@@ -1,17 +1,18 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-02T09:42:29",
-  "latest_data_date": "2026-12-01",
+  "generated_at": "2026-12-02T12:41:38",
+  "latest_data_date": "2026-12-02",
   "scan_date": "2026-12-02",
   "summary": {
-    "tomorrow": 3,
-    "executed_today": 1
+    "tomorrow": 0,
+    "executed_today": 3
   },
-  "tomorrow": [
+  "tomorrow": [],
+  "today": [
     {
       "id": "a8af92268649253e4f",
       "action": "ENTER",
-      "status": "PENDING",
+      "status": "EXECUTED",
       "signal_date": "2026-12-01",
       "planned_execution": "NEXT MARKET OPEN",
       "symbol": "WOCKPHARMA",
@@ -20,6 +21,8 @@
       "strategy_label": "Donchian Breakout (45/32)",
       "trigger_price": 2445.2,
       "trigger_basis": "Signal-day close",
+      "execution_date": "2026-12-02",
+      "execution_price": 2438.0,
       "reason": "PASS | EL@Entry PASS 2026-12-01 | Score 105 | RS20 19.1% | 52W -0.8% | 20D high + 50DMA reclaim | Filter@Entry 2026-12-01 | 2024 5/5 (100%)",
       "position_size_label": "3k",
       "news_tag": "No News",
@@ -36,7 +39,7 @@
     {
       "id": "aad025bd1d905354e3",
       "action": "ENTER",
-      "status": "PENDING",
+      "status": "EXECUTED",
       "signal_date": "2026-12-01",
       "planned_execution": "NEXT MARKET OPEN",
       "symbol": "POWERINDIA",
@@ -45,6 +48,8 @@
       "strategy_label": "EMA Crossover (12/26) + 0.5x ATR Band",
       "trigger_price": 33150.0,
       "trigger_basis": "Signal-day close",
+      "execution_date": "2026-12-02",
+      "execution_price": 33400.0,
       "reason": "PASS | EL@Entry PASS 2026-12-01 | Score 97 | RS20 12.3% | 52W -14.5% | 20D high + 50DMA reclaim | Filter@Entry 2026-12-01 | 2024 5/5 (100%)",
       "position_size_label": "1k",
       "news_tag": "Neutral",
@@ -61,7 +66,7 @@
     {
       "id": "09a95e4b872b691573",
       "action": "ENTER",
-      "status": "PENDING",
+      "status": "EXECUTED",
       "signal_date": "2026-12-01",
       "planned_execution": "NEXT MARKET OPEN",
       "symbol": "DEEPAKFERT",
@@ -70,6 +75,8 @@
       "strategy_label": "52W High Cross Within 10%",
       "trigger_price": 1519.3,
       "trigger_basis": "Signal-day close",
+      "execution_date": "2026-12-02",
+      "execution_price": 1520.0,
       "reason": "PASS | EL@Entry PASS 2026-12-01 | Score 100 | RS20 28.6% | 52W -9.6% | 20D high | Filter@Entry 2026-12-01 | 2024 4/5 (80%)",
       "position_size_label": "5k",
       "news_tag": "Neutral",
@@ -81,35 +88,6 @@
       "news_score_sum": 0,
       "news_latest_date": "2026-12-01",
       "news_latest_subject": "Copy of Newspaper Publication",
-      "news_fetch_status": "OK"
-    }
-  ],
-  "today": [
-    {
-      "id": "caf5b810f8a1ad51d7",
-      "action": "ENTER",
-      "status": "EXECUTED",
-      "signal_date": "2026-11-30",
-      "planned_execution": "NEXT MARKET OPEN",
-      "symbol": "URBANCO",
-      "cap_bucket": "Small",
-      "strategy_key": "sma_20_50_atr05_band",
-      "strategy_label": "SMA Crossover (20/50) + 0.5x ATR Band",
-      "trigger_price": 187.86,
-      "trigger_basis": "Signal-day close",
-      "execution_date": "2026-12-01",
-      "execution_price": 187.61,
-      "reason": "PASS | EL@Entry PASS 2026-11-30 | Score 100 | RS20 16.4% | 52W -1.0% | 20D high | Filter@Entry 2026-11-30 | 2024 4/5 (80%)",
-      "position_size_label": "3k",
-      "news_tag": "Neutral",
-      "news_catalyst": "NA",
-      "news_catalysts": "NA",
-      "news_count": 1,
-      "news_positive_count": 0,
-      "news_negative_count": 0,
-      "news_score_sum": 0,
-      "news_latest_date": "2026-11-26",
-      "news_latest_subject": "Press Release",
       "news_fetch_status": "OK"
     }
   ]

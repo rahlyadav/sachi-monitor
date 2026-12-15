@@ -1,30 +1,27 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-11T05:03:48",
-  "latest_data_date": "2026-12-10",
-  "scan_date": "2026-12-11",
+  "generated_at": "2026-12-15T09:12:20",
+  "latest_data_date": "2026-12-14",
+  "scan_date": "2026-12-15",
   "summary": {
-    "tomorrow": 0,
-    "executed_today": 1
+    "tomorrow": 1,
+    "executed_today": 0
   },
-  "tomorrow": [],
-  "today": [
+  "tomorrow": [
     {
-      "id": "0d534ddf2b3c38707d",
+      "id": "41a6a38e36b6d91d36",
       "action": "ENTER",
-      "status": "EXECUTED",
-      "signal_date": "2026-12-09",
+      "status": "PENDING",
+      "signal_date": "2026-12-14",
       "planned_execution": "NEXT MARKET OPEN",
-      "symbol": "PARAS",
-      "cap_bucket": "Micro",
-      "strategy_key": "sma_20_50_atr05_band",
-      "strategy_label": "SMA Crossover (20/50) + 0.5x ATR Band",
-      "trigger_price": 1524.4,
+      "symbol": "ENDURANCE",
+      "cap_bucket": "Mid",
+      "strategy_key": "near52_cross_10",
+      "strategy_label": "52W High Cross Within 10%",
+      "trigger_price": 2970.4,
       "trigger_basis": "Signal-day close",
-      "execution_date": "2026-12-10",
-      "execution_price": 1528.0,
-      "reason": "PASS | EL@Entry PASS 2026-12-09 | Score 85 | RS20 18.2% | 52W -7.0% | 50DMA reclaim | Filter@Entry 2026-12-09 | 2024 5/5 (100%)",
-      "position_size_label": "1k",
+      "reason": "PASS | EL@Entry PASS 2026-12-14 | Score 97 | RS20 14.6% | 52W -3.3% | 20D high + 20DMA reclaim | Filter@Entry 2026-12-14 | 2024 4/5 (80%)",
+      "position_size_label": "3k",
       "news_tag": "Neutral",
       "news_catalyst": "NA",
       "news_catalysts": "NA",
@@ -32,9 +29,10 @@
       "news_positive_count": 0,
       "news_negative_count": 0,
       "news_score_sum": 0,
-      "news_latest_date": "2026-12-04",
-      "news_latest_subject": "Shareholders meeting",
+      "news_latest_date": "2026-12-14",
+      "news_latest_subject": "Rumour Verification - Regulation 30(11)",
       "news_fetch_status": "OK"
     }
-  ]
+  ],
+  "today": []
 }

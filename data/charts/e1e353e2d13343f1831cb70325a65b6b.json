@@ -16,11 +16,11 @@
     "exit_price": 490.0,
     "realized_return_pct": -12.5,
     "close_reason": "EXIT NEXT OPEN: Strategy exit signal on the latest close; execute at the next market open",
-    "latest_date": "2026-12-15",
-    "latest_close": 565.85,
-    "return_pct": 1.0446428571428523,
-    "pnl": 5.850000000000023,
-    "bars_held": 64,
+    "latest_date": "2026-12-16",
+    "latest_close": 561.8,
+    "return_pct": 0.3214285714285614,
+    "pnl": 1.7999999999999545,
+    "bars_held": 65,
     "position_tier": "Strong",
     "suggested_capital": 3000,
     "position_size_label": "3k",
@@ -37,12 +37,12 @@
     "indicator_description": "Adds a lower panel with EMA12, EMA26, and EMA26 +/- 0.5x ATR(14) band."
   },
   "metrics": {
-    "total_return_c_pct": 19.80468516254035,
+    "total_return_c_pct": 18.947198240373165,
     "trades": 12,
     "win_rate_pct": 25.0,
-    "avg_trade_pct": 3.78288065526347,
-    "sharpe": 0.23150956224560568,
-    "max_drawdown_pct": -40.268962728187915
+    "avg_trade_pct": 3.7252129918717563,
+    "sharpe": 0.22725339105872858,
+    "max_drawdown_pct": -40.69648009312712
   },
   "manual_stop_price": null,
   "chart_start_date": "2026-09-09",

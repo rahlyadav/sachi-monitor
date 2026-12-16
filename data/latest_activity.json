@@ -1,17 +1,18 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-15T09:12:20",
-  "latest_data_date": "2026-12-14",
-  "scan_date": "2026-12-15",
+  "generated_at": "2026-12-16T05:30:15",
+  "latest_data_date": "2026-12-15",
+  "scan_date": "2026-12-16",
   "summary": {
-    "tomorrow": 1,
-    "executed_today": 0
+    "tomorrow": 0,
+    "executed_today": 1
   },
-  "tomorrow": [
+  "tomorrow": [],
+  "today": [
     {
       "id": "41a6a38e36b6d91d36",
       "action": "ENTER",
-      "status": "PENDING",
+      "status": "EXECUTED",
       "signal_date": "2026-12-14",
       "planned_execution": "NEXT MARKET OPEN",
       "symbol": "ENDURANCE",
@@ -20,6 +21,8 @@
       "strategy_label": "52W High Cross Within 10%",
       "trigger_price": 2970.4,
       "trigger_basis": "Signal-day close",
+      "execution_date": "2026-12-15",
+      "execution_price": 2996.4,
       "reason": "PASS | EL@Entry PASS 2026-12-14 | Score 97 | RS20 14.6% | 52W -3.3% | 20D high + 20DMA reclaim | Filter@Entry 2026-12-14 | 2024 4/5 (80%)",
       "position_size_label": "3k",
       "news_tag": "Neutral",
@@ -33,6 +36,5 @@
       "news_latest_subject": "Rumour Verification - Regulation 30(11)",
       "news_fetch_status": "OK"
     }
-  ],
-  "today": []
+  ]
 }

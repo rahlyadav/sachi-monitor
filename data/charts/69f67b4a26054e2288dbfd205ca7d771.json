@@ -12,11 +12,11 @@
     "stop_loss_pct": 0.0,
     "manual_stop_price": null,
     "status": "ACTIVE",
-    "latest_date": "2026-12-16",
+    "latest_date": "2026-12-17",
     "latest_close": 2258.0,
     "return_pct": 7.27350467955723,
     "pnl": 153.0999999999999,
-    "bars_held": 29,
+    "bars_held": 30,
     "position_tier": "Strong",
     "suggested_capital": 3000,
     "position_size_label": "3k",
@@ -56,12 +56,12 @@
     "trades": 12,
     "win_rate_pct": 66.66666666666666,
     "avg_trade_pct": 14.287924158599221,
-    "sharpe": 0.9092974998399871,
+    "sharpe": 0.9090059901644553,
     "max_drawdown_pct": -35.20421687085729
   },
   "manual_stop_price": null,
   "chart_start_date": "2026-11-03",
-  "chart_end_date": "2026-12-16",
+  "chart_end_date": "2026-12-17",
   "chart_end_reason": "latest",
   "indicator_columns": [
     "sma_20",
@@ -370,6 +370,16 @@
       "sma_50": 2040.156,
       "sma50_atr_upper_05": 2072.9952857142857,
       "sma50_atr_lower_05": 2007.3167142857142
+    },
+    {
+      "date": "2026-12-17",
+      "Close": 2258.0,
+      "position": 1.0,
+      "trade_signal": 1.0,
+      "sma_20": 2161.2200000000003,
+      "sma_50": 2048.276,
+      "sma50_atr_upper_05": 2080.129571428571,
+      "sma50_atr_lower_05": 2016.4224285714283
     }
   ]
 }

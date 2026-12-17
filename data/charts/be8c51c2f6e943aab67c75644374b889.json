@@ -12,11 +12,11 @@
     "stop_loss_pct": 0.0,
     "manual_stop_price": null,
     "status": "ACTIVE",
-    "latest_date": "2026-12-16",
-    "latest_close": 1521.1,
-    "return_pct": 11.763409257898605,
-    "pnl": 160.0999999999999,
-    "bars_held": 127,
+    "latest_date": "2026-12-17",
+    "latest_close": 1530.2,
+    "return_pct": 12.432035268185171,
+    "pnl": 169.20000000000005,
+    "bars_held": 128,
     "position_tier": "Normal",
     "suggested_capital": 1000,
     "position_size_label": "1k",
@@ -33,16 +33,16 @@
     "indicator_description": "Uses combined signal from SMA50/75/100/150/200 ATR-band strategies (\u00b11.0 ATR)."
   },
   "metrics": {
-    "total_return_c_pct": -16.17481353722392,
+    "total_return_c_pct": -15.673328298376198,
     "trades": 7,
     "win_rate_pct": 28.57142857142857,
-    "avg_trade_pct": -3.0130179484828368,
-    "sharpe": -0.09258464961793025,
+    "avg_trade_pct": -2.9110491666175915,
+    "sharpe": -0.08449042855106008,
     "max_drawdown_pct": -35.704457489825145
   },
   "manual_stop_price": null,
   "chart_start_date": "2026-06-12",
-  "chart_end_date": "2026-12-16",
+  "chart_end_date": "2026-12-17",
   "chart_end_reason": "latest",
   "indicator_columns": [
     "sma_50",
@@ -1460,6 +1460,17 @@
       "sma_100": 1610.469,
       "sma_150": 1523.9366666666667,
       "sma_200": 1442.2314999999999
+    },
+    {
+      "date": "2026-12-17",
+      "Close": 1530.2,
+      "position": 1.0,
+      "trade_signal": 1.0,
+      "sma_50": 1567.8659999999998,
+      "sma_75": 1608.4586666666669,
+      "sma_100": 1611.41,
+      "sma_150": 1526.3419999999999,
+      "sma_200": 1443.1915
     }
   ]
 }

@@ -1,0 +1,81 @@
+{
+  "schema_version": 1,
+  "trade": {
+    "id": "faddc0f7b89e4562a4cbdbfc1f325413",
+    "symbol": "BELRISE",
+    "cap_bucket": "Small",
+    "strategy_key": "donchian_45_32",
+    "strategy_label": "Donchian Breakout (45/32)",
+    "entry_date": "2026-12-22",
+    "entry_price": 275.45,
+    "quantity": 1.0,
+    "stop_loss_pct": 0.0,
+    "manual_stop_price": null,
+    "status": "ACTIVE",
+    "latest_date": "2026-12-22",
+    "latest_close": 278.84,
+    "return_pct": 1.2307133781085389,
+    "pnl": 3.3899999999999864,
+    "bars_held": 0,
+    "position_tier": "Strong",
+    "suggested_capital": 3000,
+    "position_size_label": "3k",
+    "position_size_reason": "Within 10% of 52-week high (-1.3%)",
+    "stop_text": "",
+    "action": "HOLD",
+    "reason": "Strategy position is still active",
+    "action_sort": 5,
+    "source_signal_date": "2026-12-21",
+    "source_trigger_price": 279.67,
+    "source_trigger_basis": "Signal-day close",
+    "news_tag": "Neutral",
+    "news_catalyst": "results_event",
+    "news_catalysts": "results_event",
+    "news_count": 8,
+    "news_positive_count": 0,
+    "news_negative_count": 0,
+    "news_score_sum": 0,
+    "news_score_max": 0,
+    "news_score_min": 0,
+    "news_window_start": "2026-12-14",
+    "news_window_end": "2026-12-21",
+    "news_window_days": 7,
+    "news_latest_date": "2026-12-21",
+    "news_latest_subject": "Reply to Clarification- Financial results",
+    "news_latest_source": "NSE",
+    "news_fetch_status": "OK"
+  },
+  "strategy": {
+    "key": "donchian_45_32",
+    "label": "Donchian Breakout (45/32)",
+    "description": "Long when close breaks above prior 45-day high; exit when close falls below prior 32-day low.",
+    "indicator_description": "Adds a lower panel with close and Donchian 45/32 channels."
+  },
+  "metrics": {
+    "total_return_c_pct": 70.04189837207335,
+    "trades": 2,
+    "win_rate_pct": 100.0,
+    "avg_trade_pct": 37.780107646908675,
+    "sharpe": 1.2397916351131733,
+    "max_drawdown_pct": -14.6703355994389
+  },
+  "manual_stop_price": null,
+  "chart_start_date": "2026-12-22",
+  "chart_end_date": "2026-12-22",
+  "chart_end_reason": "latest",
+  "indicator_columns": [
+    "donchian_entry_high_45",
+    "donchian_exit_low_32"
+  ],
+  "stop_columns": [],
+  "points": [
+    {
+      "date": "2026-12-22",
+      "Close": 278.84,
+      "position": 1.0,
+      "trade_signal": 1.0,
+      "donchian_entry_high_45": 279.67,
+      "donchian_exit_low_32": 213.63
+    }
+  ]
+}

@@ -1,32 +1,32 @@
 {
-  "generated_at": "2026-12-23T18:32:03",
-  "latest_data_date": "2026-12-23",
+  "generated_at": "2026-12-24T18:17:12",
+  "latest_data_date": "2026-12-24",
   "csv_files": 782,
   "universe": {
     "stocks": 760,
     "indices": 5
   },
   "prediction": {
-    "generated_at": "2026-12-23T18:31:47",
-    "rows": 2,
-    "matches": 2,
-    "entry_signals": 24,
-    "filter_reject": 1,
-    "early_leader_reject": 21
+    "generated_at": "2026-12-24T18:16:57",
+    "rows": 0,
+    "matches": 0,
+    "entry_signals": 16,
+    "filter_reject": 2,
+    "early_leader_reject": 14
   },
   "monitor": {
-    "rows": 126,
-    "total_trades": 126,
-    "active": 56,
-    "closed": 70,
-    "hold": 55,
+    "rows": 128,
+    "total_trades": 128,
+    "active": 57,
+    "closed": 71,
+    "hold": 57,
     "stop_hit": 0,
-    "exit_next_open": 1,
+    "exit_next_open": 0,
     "exit_signal": 0,
     "watch": 0,
     "error": 0,
-    "latest_data_date": "2026-12-23",
-    "updated_at": "2026-12-23T18:31:56"
+    "latest_data_date": "2026-12-24",
+    "updated_at": "2026-12-24T18:17:05"
   },
   "charts": {
     "written": 120,

@@ -12,19 +12,21 @@
     "stop_loss_pct": 0.0,
     "manual_stop_price": null,
     "status": "ACTIVE",
-    "latest_date": "2026-12-24",
-    "latest_close": 1611.0,
-    "return_pct": 26.960359366380327,
-    "pnl": 342.0999999999999,
-    "bars_held": 114,
+    "latest_date": "2026-12-28",
+    "latest_close": 1610.9,
+    "return_pct": 26.952478524706436,
+    "pnl": 342.0,
+    "bars_held": 116,
     "position_tier": "Strong",
     "suggested_capital": 3000,
     "position_size_label": "3k",
     "position_size_reason": "Within 10% of 52-week high (-8.6%)",
     "stop_text": "",
-    "action": "HOLD",
-    "reason": "Strategy position is still active",
-    "action_sort": 5
+    "action": "EXIT NEXT OPEN",
+    "reason": "Strategy exit signal on the latest close; execute at the next market open",
+    "suggested_exit_date": "",
+    "suggested_exit_price": "",
+    "action_sort": 2
   },
   "strategy": {
     "key": "sma_20_50_atr05_band",
@@ -33,16 +35,16 @@
     "indicator_description": "Adds a lower panel with SMA20, SMA50, and SMA50 +/- 0.5x ATR(14) band."
   },
   "metrics": {
-    "total_return_c_pct": 449.39371501672065,
+    "total_return_c_pct": 449.35961236526094,
     "trades": 7,
     "win_rate_pct": 85.71428571428571,
-    "avg_trade_pct": 29.39978901369132,
-    "sharpe": 1.175263633292201,
+    "avg_trade_pct": 29.398663179166473,
+    "sharpe": 1.174290002010982,
     "max_drawdown_pct": -26.923639445672908
   },
   "manual_stop_price": null,
   "chart_start_date": "2026-07-10",
-  "chart_end_date": "2026-12-24",
+  "chart_end_date": "2026-12-28",
   "chart_end_reason": "latest",
   "indicator_columns": [
     "sma_20",
@@ -1201,6 +1203,26 @@
       "sma_50": 1725.9880000000003,
       "sma50_atr_upper_05": 1750.1415714285718,
       "sma50_atr_lower_05": 1701.8344285714288
+    },
+    {
+      "date": "2026-12-24",
+      "Close": 1611.0,
+      "position": 1.0,
+      "trade_signal": 1.0,
+      "sma_20": 1699.985,
+      "sma_50": 1723.9080000000001,
+      "sma50_atr_upper_05": 1748.5972857142858,
+      "sma50_atr_lower_05": 1699.2187142857144
+    },
+    {
+      "date": "2026-12-28",
+      "Close": 1610.9,
+      "position": 1.0,
+      "trade_signal": 0.0,
+      "sma_20": 1688.595,
+      "sma_50": 1721.878,
+      "sma50_atr_upper_05": 1745.9244285714285,
+      "sma50_atr_lower_05": 1697.8315714285714
     }
   ]
 }

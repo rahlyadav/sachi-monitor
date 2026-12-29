@@ -1,17 +1,46 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-28T22:01:57",
-  "latest_data_date": "2026-12-28",
-  "scan_date": "2026-12-28",
+  "generated_at": "2026-12-29T19:23:20",
+  "latest_data_date": "2026-12-29",
+  "scan_date": "2026-12-29",
   "summary": {
-    "tomorrow": 2,
-    "executed_today": 0
+    "tomorrow": 1,
+    "executed_today": 2
   },
   "tomorrow": [
     {
-      "id": "ec6821bf5d12146af0",
+      "id": "20cea6acd8636ecd5d",
       "action": "EXIT",
       "status": "PENDING",
+      "signal_date": "2026-12-29",
+      "planned_execution": "NEXT MARKET OPEN",
+      "symbol": "GALLANTT",
+      "cap_bucket": "Small",
+      "strategy_key": "donchian_45_32",
+      "strategy_label": "Donchian Breakout (45/32)",
+      "entry_date": "2026-10-16",
+      "entry_price": 625.4,
+      "trigger_price": 518.25,
+      "trigger_basis": "Signal-day close",
+      "reason": "Strategy exit signal on the latest close; execute at the next market open",
+      "position_size_label": "1k",
+      "news_tag": "Neutral",
+      "news_catalyst": "NA",
+      "news_catalysts": "NA",
+      "news_count": 4,
+      "news_positive_count": 0,
+      "news_negative_count": 0,
+      "news_score_sum": 0,
+      "news_latest_date": "2026-10-14",
+      "news_latest_subject": "Analysts/Institutional Investor Meet/Con. Call Updates",
+      "news_fetch_status": "OK"
+    }
+  ],
+  "today": [
+    {
+      "id": "ec6821bf5d12146af0",
+      "action": "EXIT",
+      "status": "EXECUTED",
       "signal_date": "2026-12-28",
       "planned_execution": "NEXT MARKET OPEN",
       "symbol": "APOLLO",
@@ -22,6 +51,8 @@
       "entry_price": 433.0,
       "trigger_price": 410.1,
       "trigger_basis": "Signal-day close",
+      "execution_date": "2026-12-29",
+      "execution_price": 409.0,
       "reason": "Strategy exit signal on the latest close; execute at the next market open",
       "position_size_label": "1k",
       "news_tag": "Neutral",
@@ -38,7 +69,7 @@
     {
       "id": "700a66325aba0e4f9c",
       "action": "EXIT",
-      "status": "PENDING",
+      "status": "EXECUTED",
       "signal_date": "2026-12-28",
       "planned_execution": "NEXT MARKET OPEN",
       "symbol": "PAYTM",
@@ -49,9 +80,10 @@
       "entry_price": 1268.9,
       "trigger_price": 1610.9,
       "trigger_basis": "Signal-day close",
+      "execution_date": "2026-12-29",
+      "execution_price": 1610.9,
       "reason": "Strategy exit signal on the latest close; execute at the next market open",
       "position_size_label": "3k"
     }
-  ],
-  "today": []
+  ]
 }

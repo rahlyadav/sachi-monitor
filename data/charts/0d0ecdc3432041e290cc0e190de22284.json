@@ -12,10 +12,10 @@
     "stop_loss_pct": 0.0,
     "manual_stop_price": null,
     "status": "ACTIVE",
-    "latest_date": "2026-12-28",
-    "latest_close": 1170.35,
-    "return_pct": 17.035,
-    "pnl": 170.3499999999999,
+    "latest_date": "2026-12-29",
+    "latest_close": 1164.25,
+    "return_pct": 16.425,
+    "pnl": 164.25,
     "bars_held": 73,
     "position_tier": "Normal",
     "suggested_capital": 1000,
@@ -33,16 +33,16 @@
     "indicator_description": "Uses combined signal from SMA50/75/100/150/200 ATR-band strategies (\u00b11.0 ATR)."
   },
   "metrics": {
-    "total_return_c_pct": 95.55392502035926,
+    "total_return_c_pct": 94.5346752723145,
     "trades": 9,
     "win_rate_pct": 44.44444444444444,
-    "avg_trade_pct": 12.822460855458997,
-    "sharpe": 0.5449726808728258,
+    "avg_trade_pct": 12.75468307768122,
+    "sharpe": 0.5418374024371895,
     "max_drawdown_pct": -40.49606106027822
   },
   "manual_stop_price": null,
   "chart_start_date": "2026-09-09",
-  "chart_end_date": "2026-12-28",
+  "chart_end_date": "2026-12-29",
   "chart_end_reason": "latest",
   "indicator_columns": [
     "sma_50",
@@ -846,26 +846,26 @@
       "sma_200": 956.6157499999999
     },
     {
-      "date": "2026-12-24",
-      "Close": 1173.35,
-      "position": 1.0,
-      "trade_signal": 1.0,
-      "sma_50": 996.922,
-      "sma_75": 1001.46,
-      "sma_100": 976.556,
-      "sma_150": 977.5156666666667,
-      "sma_200": 958.311
-    },
-    {
       "date": "2026-12-28",
       "Close": 1170.35,
       "position": 1.0,
       "trade_signal": 1.0,
-      "sma_50": 1001.5509999999999,
-      "sma_75": 1004.394,
-      "sma_100": 978.928,
-      "sma_150": 978.5736666666668,
-      "sma_200": 959.98
+      "sma_50": 996.862,
+      "sma_75": 1001.42,
+      "sma_100": 976.5260000000001,
+      "sma_150": 977.4956666666667,
+      "sma_200": 958.296
+    },
+    {
+      "date": "2026-12-29",
+      "Close": 1164.25,
+      "position": 1.0,
+      "trade_signal": 1.0,
+      "sma_50": 1001.3689999999999,
+      "sma_75": 1004.2726666666666,
+      "sma_100": 978.8370000000001,
+      "sma_150": 978.513,
+      "sma_200": 959.9345000000001
     }
   ]
 }

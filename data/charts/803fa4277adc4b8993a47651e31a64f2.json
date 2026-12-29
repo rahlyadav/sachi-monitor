@@ -12,10 +12,10 @@
     "stop_loss_pct": 0.0,
     "manual_stop_price": null,
     "status": "ACTIVE",
-    "latest_date": "2026-12-28",
-    "latest_close": 1295.5,
-    "return_pct": 30.85858585858585,
-    "pnl": 305.5,
+    "latest_date": "2026-12-29",
+    "latest_close": 1325.0,
+    "return_pct": 33.83838383838385,
+    "pnl": 335.0,
     "bars_held": 85,
     "position_tier": "Strong",
     "suggested_capital": 3000,
@@ -33,16 +33,16 @@
     "indicator_description": "Adds a lower panel with EMA12, EMA26, and EMA26 +/- 0.5x ATR(14) band."
   },
   "metrics": {
-    "total_return_c_pct": 292.52919438219965,
+    "total_return_c_pct": 301.4675280250209,
     "trades": 12,
     "win_rate_pct": 66.66666666666666,
-    "avg_trade_pct": 15.995816748451736,
-    "sharpe": 0.7558637794298848,
+    "avg_trade_pct": 16.244133246768236,
+    "sharpe": 0.7654216926853672,
     "max_drawdown_pct": -42.453776146215006
   },
   "manual_stop_price": null,
   "chart_start_date": "2026-08-24",
-  "chart_end_date": "2026-12-28",
+  "chart_end_date": "2026-12-29",
   "chart_end_reason": "latest",
   "indicator_columns": [
     "ema_12",
@@ -893,24 +893,24 @@
       "ema26_atr_lower_05": 1228.0862449851213
     },
     {
-      "date": "2026-12-24",
-      "Close": 1289.4,
-      "position": 1.0,
-      "trade_signal": 1.0,
-      "ema_12": 1287.0359255331152,
-      "ema_26": 1251.8244331872818,
-      "ema26_atr_upper_05": 1271.8065760444247,
-      "ema26_atr_lower_05": 1231.842290330139
-    },
-    {
       "date": "2026-12-28",
       "Close": 1295.5,
       "position": 1.0,
       "trade_signal": 1.0,
-      "ema_12": 1288.338090835713,
-      "ema_26": 1255.0596603585943,
-      "ema26_atr_upper_05": 1274.8668032157373,
-      "ema26_atr_lower_05": 1235.2525175014514
+      "ema_12": 1287.9743870715768,
+      "ema_26": 1252.2762850391337,
+      "ema26_atr_upper_05": 1272.5048564677052,
+      "ema26_atr_lower_05": 1232.0477136105621
+    },
+    {
+      "date": "2026-12-29",
+      "Close": 1325.0,
+      "position": 1.0,
+      "trade_signal": 1.0,
+      "ema_12": 1293.670635214411,
+      "ema_26": 1257.6632268880867,
+      "ema26_atr_upper_05": 1278.2346554595154,
+      "ema26_atr_lower_05": 1237.091798316658
     }
   ]
 }

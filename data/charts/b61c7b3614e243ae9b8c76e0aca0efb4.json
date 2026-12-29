@@ -12,7 +12,7 @@
     "stop_loss_pct": 0.0,
     "manual_stop_price": null,
     "status": "ACTIVE",
-    "latest_date": "2026-12-28",
+    "latest_date": "2026-12-29",
     "latest_close": 2160.0,
     "return_pct": 22.18576762077158,
     "pnl": 392.20000000000005,
@@ -61,7 +61,7 @@
   },
   "manual_stop_price": null,
   "chart_start_date": "2026-11-02",
-  "chart_end_date": "2026-12-28",
+  "chart_end_date": "2026-12-29",
   "chart_end_reason": "latest",
   "indicator_columns": [
     "donchian_entry_high_45",
@@ -366,15 +366,15 @@
       "donchian_exit_low_32": 1821.7
     },
     {
-      "date": "2026-12-24",
-      "Close": 2160.6,
+      "date": "2026-12-28",
+      "Close": 2160.0,
       "position": 1.0,
       "trade_signal": 1.0,
       "donchian_entry_high_45": 2205.0,
       "donchian_exit_low_32": 1859.8
     },
     {
-      "date": "2026-12-28",
+      "date": "2026-12-29",
       "Close": 2160.0,
       "position": 1.0,
       "trade_signal": 1.0,

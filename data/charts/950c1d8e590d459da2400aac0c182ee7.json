@@ -16,10 +16,10 @@
     "exit_price": 154.96,
     "realized_return_pct": -11.532313313541898,
     "close_reason": "EXIT NEXT OPEN: Strategy exit signal on the latest close; execute at the next market open",
-    "latest_date": "2026-12-28",
-    "latest_close": 150.6,
-    "return_pct": -14.021466088147982,
-    "pnl": -24.560000000000002,
+    "latest_date": "2026-12-29",
+    "latest_close": 151.28,
+    "return_pct": -13.633249600365382,
+    "pnl": -23.879999999999995,
     "bars_held": 27,
     "position_tier": "Micro",
     "suggested_capital": 1000,
@@ -272,14 +272,6 @@
       "trade_signal": 0.0,
       "donchian_entry_high_45": 177.07,
       "donchian_exit_low_32": 152.77
-    },
-    {
-      "date": "2026-12-24",
-      "Close": 153.87,
-      "position": 0.0,
-      "trade_signal": 0.0,
-      "donchian_entry_high_45": 177.07,
-      "donchian_exit_low_32": 150.98
     },
     {
       "date": "2026-12-24",

@@ -12,10 +12,10 @@
     "stop_loss_pct": 0.0,
     "manual_stop_price": null,
     "status": "ACTIVE",
-    "latest_date": "2026-12-28",
-    "latest_close": 1480.6,
-    "return_pct": 8.787656135194698,
-    "pnl": 119.59999999999991,
+    "latest_date": "2026-12-29",
+    "latest_close": 1477.6,
+    "return_pct": 8.56722997795738,
+    "pnl": 116.59999999999991,
     "bars_held": 135,
     "position_tier": "Normal",
     "suggested_capital": 1000,
@@ -33,16 +33,16 @@
     "indicator_description": "Uses combined signal from SMA50/75/100/150/200 ATR-band strategies (\u00b11.0 ATR)."
   },
   "metrics": {
-    "total_return_c_pct": -18.406698391436304,
+    "total_return_c_pct": -18.572023195452037,
     "trades": 7,
     "win_rate_pct": 28.57142857142857,
-    "avg_trade_pct": -3.466835054586396,
-    "sharpe": -0.12698720734628513,
+    "avg_trade_pct": -3.500451136519995,
+    "sharpe": -0.1296797999997397,
     "max_drawdown_pct": -35.704457489825145
   },
   "manual_stop_price": null,
   "chart_start_date": "2026-06-12",
-  "chart_end_date": "2026-12-28",
+  "chart_end_date": "2026-12-29",
   "chart_end_reason": "latest",
   "indicator_columns": [
     "sma_50",
@@ -1528,26 +1528,26 @@
       "sma_200": 1449.4865
     },
     {
-      "date": "2026-12-24",
-      "Close": 1476.4,
-      "position": 1.0,
-      "trade_signal": 1.0,
-      "sma_50": 1547.348,
-      "sma_75": 1591.328,
-      "sma_100": 1611.1989999999998,
-      "sma_150": 1539.4533333333334,
-      "sma_200": 1451.1585
-    },
-    {
       "date": "2026-12-28",
       "Close": 1480.6,
       "position": 1.0,
       "trade_signal": 1.0,
-      "sma_50": 1543.6,
-      "sma_75": 1588.3306666666665,
-      "sma_100": 1609.846,
-      "sma_150": 1541.3220000000001,
-      "sma_200": 1452.7875
+      "sma_50": 1547.432,
+      "sma_75": 1591.384,
+      "sma_100": 1611.241,
+      "sma_150": 1539.4813333333334,
+      "sma_200": 1451.1795000000002
+    },
+    {
+      "date": "2026-12-29",
+      "Close": 1477.6,
+      "position": 1.0,
+      "trade_signal": 1.0,
+      "sma_50": 1543.624,
+      "sma_75": 1588.3466666666666,
+      "sma_100": 1609.8580000000002,
+      "sma_150": 1541.33,
+      "sma_200": 1452.7935
     }
   ]
 }

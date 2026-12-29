@@ -11,22 +11,24 @@
     "quantity": 1.0,
     "stop_loss_pct": 0.0,
     "manual_stop_price": null,
-    "status": "ACTIVE",
-    "latest_date": "2026-12-28",
-    "latest_close": 1610.9,
-    "return_pct": 26.952478524706436,
-    "pnl": 342.0,
+    "status": "CLOSED",
+    "exit_date": "2026-12-29",
+    "exit_price": 1610.9,
+    "realized_return_pct": 26.952478524706436,
+    "close_reason": "EXIT NEXT OPEN: Strategy exit signal on the latest close; execute at the next market open",
+    "latest_date": "2026-12-29",
+    "latest_close": 1624.8,
+    "return_pct": 28.04791551737724,
+    "pnl": 355.89999999999986,
     "bars_held": 116,
     "position_tier": "Strong",
     "suggested_capital": 3000,
     "position_size_label": "3k",
     "position_size_reason": "Within 10% of 52-week high (-8.6%)",
     "stop_text": "",
-    "action": "EXIT NEXT OPEN",
-    "reason": "Strategy exit signal on the latest close; execute at the next market open",
-    "suggested_exit_date": "",
-    "suggested_exit_price": "",
-    "action_sort": 2
+    "action": "CLOSED",
+    "reason": "EXIT NEXT OPEN: Strategy exit signal on the latest close; execute at the next market open",
+    "action_sort": 8
   },
   "strategy": {
     "key": "sma_20_50_atr05_band",
@@ -35,17 +37,17 @@
     "indicator_description": "Adds a lower panel with SMA20, SMA50, and SMA50 +/- 0.5x ATR(14) band."
   },
   "metrics": {
-    "total_return_c_pct": 449.35961236526094,
+    "total_return_c_pct": 454.0998809181674,
     "trades": 7,
     "win_rate_pct": 85.71428571428571,
-    "avg_trade_pct": 29.398663179166473,
-    "sharpe": 1.174290002010982,
+    "avg_trade_pct": 29.55515417811944,
+    "sharpe": 1.1793409972826292,
     "max_drawdown_pct": -26.923639445672908
   },
   "manual_stop_price": null,
   "chart_start_date": "2026-07-10",
-  "chart_end_date": "2026-12-28",
-  "chart_end_reason": "latest",
+  "chart_end_date": "2026-12-29",
+  "chart_end_reason": "exit",
   "indicator_columns": [
     "sma_20",
     "sma_50",
@@ -1205,24 +1207,24 @@
       "sma50_atr_lower_05": 1701.8344285714288
     },
     {
-      "date": "2026-12-24",
-      "Close": 1611.0,
-      "position": 1.0,
-      "trade_signal": 1.0,
-      "sma_20": 1699.985,
-      "sma_50": 1723.9080000000001,
-      "sma50_atr_upper_05": 1748.5972857142858,
-      "sma50_atr_lower_05": 1699.2187142857144
-    },
-    {
       "date": "2026-12-28",
       "Close": 1610.9,
       "position": 1.0,
+      "trade_signal": 1.0,
+      "sma_20": 1699.98,
+      "sma_50": 1723.906,
+      "sma50_atr_upper_05": 1747.9417142857142,
+      "sma50_atr_lower_05": 1699.8702857142857
+    },
+    {
+      "date": "2026-12-29",
+      "Close": 1624.8,
+      "position": 1.0,
       "trade_signal": 0.0,
-      "sma_20": 1688.595,
-      "sma_50": 1721.878,
-      "sma50_atr_upper_05": 1745.9244285714285,
-      "sma50_atr_lower_05": 1697.8315714285714
+      "sma_20": 1689.2849999999999,
+      "sma_50": 1722.154,
+      "sma50_atr_upper_05": 1745.346857142857,
+      "sma50_atr_lower_05": 1698.961142857143
     }
   ]
 }

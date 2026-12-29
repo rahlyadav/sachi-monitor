@@ -12,10 +12,10 @@
     "stop_loss_pct": 0.0,
     "manual_stop_price": null,
     "status": "ACTIVE",
-    "latest_date": "2026-12-28",
-    "latest_close": 1513.3,
-    "return_pct": -0.9620418848167556,
-    "pnl": -14.700000000000045,
+    "latest_date": "2026-12-29",
+    "latest_close": 1515.9,
+    "return_pct": -0.7918848167539183,
+    "pnl": -12.099999999999909,
     "bars_held": 12,
     "position_tier": "Micro",
     "suggested_capital": 1000,
@@ -52,16 +52,16 @@
     "indicator_description": "Adds a lower panel with SMA20, SMA50, and SMA50 +/- 0.5x ATR(14) band."
   },
   "metrics": {
-    "total_return_c_pct": 196.849661620788,
+    "total_return_c_pct": 197.35967888122156,
     "trades": 11,
     "win_rate_pct": 45.45454545454545,
-    "avg_trade_pct": 14.834803680642663,
-    "sharpe": 0.7591396858249638,
+    "avg_trade_pct": 14.850272505012013,
+    "sharpe": 0.7600619637954572,
     "max_drawdown_pct": -48.674864819292786
   },
   "manual_stop_price": null,
   "chart_start_date": "2026-12-10",
-  "chart_end_date": "2026-12-28",
+  "chart_end_date": "2026-12-29",
   "chart_end_reason": "latest",
   "indicator_columns": [
     "sma_20",
@@ -182,24 +182,24 @@
       "sma50_atr_lower_05": 1314.1218571428572
     },
     {
-      "date": "2026-12-24",
-      "Close": 1577.0,
-      "position": 1.0,
-      "trade_signal": 1.0,
-      "sma_20": 1512.3049999999998,
-      "sma_50": 1361.4119999999998,
-      "sma50_atr_upper_05": 1401.4048571428568,
-      "sma50_atr_lower_05": 1321.4191428571428
-    },
-    {
       "date": "2026-12-28",
       "Close": 1513.3,
       "position": 1.0,
       "trade_signal": 1.0,
-      "sma_20": 1517.975,
-      "sma_50": 1366.0379999999998,
-      "sma50_atr_upper_05": 1406.6558571428568,
-      "sma50_atr_lower_05": 1325.4201428571428
+      "sma_20": 1509.12,
+      "sma_50": 1360.138,
+      "sma50_atr_upper_05": 1400.138,
+      "sma50_atr_lower_05": 1320.138
+    },
+    {
+      "date": "2026-12-29",
+      "Close": 1515.9,
+      "position": 1.0,
+      "trade_signal": 1.0,
+      "sma_20": 1514.92,
+      "sma_50": 1364.816,
+      "sma50_atr_upper_05": 1404.3767142857143,
+      "sma50_atr_lower_05": 1325.2552857142857
     }
   ]
 }

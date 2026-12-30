@@ -12,11 +12,11 @@
     "stop_loss_pct": 0.0,
     "manual_stop_price": null,
     "status": "ACTIVE",
-    "latest_date": "2026-12-29",
-    "latest_close": 2248.0,
-    "return_pct": 6.798422727920572,
-    "pnl": 143.0999999999999,
-    "bars_held": 37,
+    "latest_date": "2026-12-30",
+    "latest_close": 2291.0,
+    "return_pct": 8.84127511995818,
+    "pnl": 186.0999999999999,
+    "bars_held": 38,
     "position_tier": "Strong",
     "suggested_capital": 3000,
     "position_size_label": "3k",
@@ -52,16 +52,16 @@
     "indicator_description": "Adds a lower panel with SMA20, SMA50, and SMA50 +/- 0.5x ATR(14) band."
   },
   "metrics": {
-    "total_return_c_pct": 290.5208560977819,
+    "total_return_c_pct": 297.99078350534626,
     "trades": 12,
     "win_rate_pct": 66.66666666666666,
-    "avg_trade_pct": 14.248333995962833,
-    "sharpe": 0.9021436521469889,
+    "avg_trade_pct": 14.4185716952993,
+    "sharpe": 0.9122299771269962,
     "max_drawdown_pct": -35.20421687085729
   },
   "manual_stop_price": null,
   "chart_start_date": "2026-11-03",
-  "chart_end_date": "2026-12-29",
+  "chart_end_date": "2026-12-30",
   "chart_end_reason": "latest",
   "indicator_columns": [
     "sma_20",
@@ -450,6 +450,16 @@
       "sma_50": 2104.856,
       "sma50_atr_upper_05": 2136.181,
       "sma50_atr_lower_05": 2073.5310000000004
+    },
+    {
+      "date": "2026-12-30",
+      "Close": 2291.0,
+      "position": 1.0,
+      "trade_signal": 1.0,
+      "sma_20": 2240.96,
+      "sma_50": 2111.99,
+      "sma50_atr_upper_05": 2144.732857142857,
+      "sma50_atr_lower_05": 2079.2471428571425
     }
   ]
 }

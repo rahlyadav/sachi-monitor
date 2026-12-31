@@ -1,17 +1,18 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-30T23:57:06",
-  "latest_data_date": "2026-12-30",
-  "scan_date": "2026-12-30",
+  "generated_at": "2026-12-31T19:18:39",
+  "latest_data_date": "2026-12-31",
+  "scan_date": "2026-12-31",
   "summary": {
-    "tomorrow": 1,
+    "tomorrow": 0,
     "executed_today": 1
   },
-  "tomorrow": [
+  "tomorrow": [],
+  "today": [
     {
       "id": "e6e237b76d60214a70",
       "action": "EXIT",
-      "status": "PENDING",
+      "status": "EXECUTED",
       "signal_date": "2026-12-30",
       "planned_execution": "NEXT MARKET OPEN",
       "symbol": "CUPID",
@@ -22,6 +23,8 @@
       "entry_price": 313.5,
       "trigger_price": 292.05,
       "trigger_basis": "Signal-day close",
+      "execution_date": "2026-12-31",
+      "execution_price": 292.0,
       "reason": "Strategy exit signal on the latest close; execute at the next market open",
       "position_size_label": "1k",
       "news_tag": "Neutral",
@@ -33,37 +36,6 @@
       "news_score_sum": 0,
       "news_latest_date": "2026-09-30",
       "news_latest_subject": "Press Release",
-      "news_fetch_status": "OK"
-    }
-  ],
-  "today": [
-    {
-      "id": "20cea6acd8636ecd5d",
-      "action": "EXIT",
-      "status": "EXECUTED",
-      "signal_date": "2026-12-29",
-      "planned_execution": "NEXT MARKET OPEN",
-      "symbol": "GALLANTT",
-      "cap_bucket": "Small",
-      "strategy_key": "donchian_45_32",
-      "strategy_label": "Donchian Breakout (45/32)",
-      "entry_date": "2026-10-16",
-      "entry_price": 625.4,
-      "trigger_price": 518.25,
-      "trigger_basis": "Signal-day close",
-      "execution_date": "2026-12-30",
-      "execution_price": 523.35,
-      "reason": "Strategy exit signal on the latest close; execute at the next market open",
-      "position_size_label": "1k",
-      "news_tag": "Neutral",
-      "news_catalyst": "NA",
-      "news_catalysts": "NA",
-      "news_count": 4,
-      "news_positive_count": 0,
-      "news_negative_count": 0,
-      "news_score_sum": 0,
-      "news_latest_date": "2026-10-14",
-      "news_latest_subject": "Analysts/Institutional Investor Meet/Con. Call Updates",
       "news_fetch_status": "OK"
     }
   ]

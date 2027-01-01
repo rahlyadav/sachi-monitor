@@ -1,42 +1,12 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-31T19:18:39",
-  "latest_data_date": "2026-12-31",
-  "scan_date": "2026-12-31",
+  "generated_at": "2027-01-01T19:19:53",
+  "latest_data_date": "2027-01-01",
+  "scan_date": "2027-01-01",
   "summary": {
     "tomorrow": 0,
-    "executed_today": 1
+    "executed_today": 0
   },
   "tomorrow": [],
-  "today": [
-    {
-      "id": "e6e237b76d60214a70",
-      "action": "EXIT",
-      "status": "EXECUTED",
-      "signal_date": "2026-12-30",
-      "planned_execution": "NEXT MARKET OPEN",
-      "symbol": "CUPID",
-      "cap_bucket": "Micro",
-      "strategy_key": "donchian_45_32",
-      "strategy_label": "Donchian Breakout (45/32)",
-      "entry_date": "2026-10-01",
-      "entry_price": 313.5,
-      "trigger_price": 292.05,
-      "trigger_basis": "Signal-day close",
-      "execution_date": "2026-12-31",
-      "execution_price": 292.0,
-      "reason": "Strategy exit signal on the latest close; execute at the next market open",
-      "position_size_label": "1k",
-      "news_tag": "Neutral",
-      "news_catalyst": "NA",
-      "news_catalysts": "NA",
-      "news_count": 8,
-      "news_positive_count": 0,
-      "news_negative_count": 0,
-      "news_score_sum": 0,
-      "news_latest_date": "2026-09-30",
-      "news_latest_subject": "Press Release",
-      "news_fetch_status": "OK"
-    }
-  ]
+  "today": []
 }

@@ -12,11 +12,11 @@
     "stop_loss_pct": 0.0,
     "manual_stop_price": null,
     "status": "ACTIVE",
-    "latest_date": "2026-12-31",
-    "latest_close": 270.42,
-    "return_pct": 16.69615500798345,
-    "pnl": 38.690000000000026,
-    "bars_held": 42,
+    "latest_date": "2027-01-01",
+    "latest_close": 277.05,
+    "return_pct": 19.557243343546382,
+    "pnl": 45.32000000000002,
+    "bars_held": 43,
     "position_tier": "Strong",
     "suggested_capital": 3000,
     "position_size_label": "3k",
@@ -52,16 +52,16 @@
     "indicator_description": "Adds a lower panel with close and Donchian 45/32 channels."
   },
   "metrics": {
-    "total_return_c_pct": 120.45566805717631,
+    "total_return_c_pct": 125.86067167828081,
     "trades": 8,
     "win_rate_pct": 62.5,
-    "avg_trade_pct": 12.375344346127122,
-    "sharpe": 0.8830430266246841,
+    "avg_trade_pct": 12.732980388072491,
+    "sharpe": 0.9051248983179467,
     "max_drawdown_pct": -35.93005397461525
   },
   "manual_stop_price": null,
   "chart_start_date": "2026-10-29",
-  "chart_end_date": "2026-12-31",
+  "chart_end_date": "2027-01-01",
   "chart_end_reason": "latest",
   "indicator_columns": [
     "donchian_entry_high_45",
@@ -408,6 +408,14 @@
     {
       "date": "2026-12-31",
       "Close": 270.42,
+      "position": 1.0,
+      "trade_signal": 1.0,
+      "donchian_entry_high_45": 273.77,
+      "donchian_exit_low_32": 231.0
+    },
+    {
+      "date": "2027-01-01",
+      "Close": 277.05,
       "position": 1.0,
       "trade_signal": 1.0,
       "donchian_entry_high_45": 273.77,

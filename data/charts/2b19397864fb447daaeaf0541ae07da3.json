@@ -12,11 +12,11 @@
     "stop_loss_pct": 0.0,
     "manual_stop_price": null,
     "status": "ACTIVE",
-    "latest_date": "2026-12-31",
-    "latest_close": 2382.0,
-    "return_pct": 20.595382746051037,
-    "pnl": 406.79999999999995,
-    "bars_held": 90,
+    "latest_date": "2027-01-01",
+    "latest_close": 2528.5,
+    "return_pct": 28.012353179424878,
+    "pnl": 553.3,
+    "bars_held": 91,
     "position_tier": "Normal",
     "suggested_capital": 1000,
     "position_size_label": "1k",
@@ -33,16 +33,16 @@
     "indicator_description": "Adds a lower panel with EMA12, EMA26, and EMA26 +/- 0.5x ATR(14) band."
   },
   "metrics": {
-    "total_return_c_pct": 350.03442876810016,
+    "total_return_c_pct": 377.7128686566504,
     "trades": 13,
     "win_rate_pct": 53.84615384615385,
-    "avg_trade_pct": 15.86409052149108,
-    "sharpe": 0.7847385688466658,
+    "avg_trade_pct": 16.434626708673683,
+    "sharpe": 0.8076322500480839,
     "max_drawdown_pct": -35.732602790276246
   },
   "manual_stop_price": null,
   "chart_start_date": "2026-08-19",
-  "chart_end_date": "2026-12-31",
+  "chart_end_date": "2027-01-01",
   "chart_end_reason": "latest",
   "indicator_columns": [
     "ema_12",
@@ -961,6 +961,16 @@
       "ema_26": 2333.957875859553,
       "ema26_atr_upper_05": 2375.990018716696,
       "ema26_atr_lower_05": 2291.92573300241
+    },
+    {
+      "date": "2027-01-01",
+      "Close": 2528.5,
+      "position": 1.0,
+      "trade_signal": 1.0,
+      "ema_12": 2410.8601996222533,
+      "ema_26": 2348.36840357366,
+      "ema26_atr_upper_05": 2395.0969750022314,
+      "ema26_atr_lower_05": 2301.639832145089
     }
   ]
 }
